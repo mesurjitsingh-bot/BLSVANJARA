@@ -1,0 +1,120 @@
+{
+  "fiveSinghs": [
+    {
+      "name": "Balbir Singh",
+      "phone": "+1 (760) 960-3360"
+    },
+    {
+      "name": "Ranbir Singh",
+      "phone": "+1 (559) 547-9744"
+    },
+    {
+      "name": "Mahesh Singh",
+      "phone": "4439368342"
+    },
+    {
+      "name": "Mahendra Singh",
+      "phone": "(714) 868-5314"
+    },
+    {
+      "name": "Onkar Singh",
+      "phone": "+91 98726 32513"
+    },
+    {
+      "name": "Tajinderpal Singh",
+      "phone": "+1 (414) 943-2450"
+    }
+  ],
+  "members": [
+    {
+      "name": "Pramod Singh",
+      "state": "VA",
+      "title": "Member"
+    },
+    {
+      "name": "Suveg Singh",
+      "state": "CA",
+      "title": "Member"
+    },
+    {
+      "name": "Surjit Singh",
+      "state": "MD",
+      "title": "Member"
+    },
+    {
+      "name": "Omkar Singh",
+      "state": "NY",
+      "title": "Member"
+    },
+    {
+      "name": "Janeshwar Singh",
+      "state": "NJ",
+      "title": "Member"
+    },
+    {
+      "name": "Surjeet Singh",
+      "state": "CA",
+      "title": "Member"
+    },
+    {
+      "name": "Gurpreet Singh",
+      "state": "CA",
+      "title": "Member"
+    },
+    {
+      "name": "Chander Pal Singh",
+      "state": "IA",
+      "title": "Member"
+    },
+    {
+      "name": "Shiv Dayal Singh",
+      "state": "OH",
+      "title": "Member"
+    },
+    {
+      "name": "Brij P Singh",
+      "state": "NY",
+      "title": "Member"
+    },
+    {
+      "name": "Dipender Singh",
+      "state": "MD",
+      "title": "Member"
+    },
+    {
+      "name": "Ranbir Singh",
+      "state": "CA",
+      "title": "Member"
+    },
+    {
+      "name": "Jaswinder Singh",
+      "state": "CA",
+      "title": "Member"
+    },
+    {
+      "name": "Rampal Singh",
+      "state": "PA",
+      "title": "Member"
+    },
+    {
+      "name": "Amreek Singh",
+      "state": "IN",
+      "title": "Member"
+    },
+    {
+      "name": "Avtar Singh Rathore",
+      "state": "VA",
+      "title": "Member"
+    },
+    {
+      "name": "Amar Pal Singh",
+      "state": "IN",
+      "title": "Member"
+    },
+    {
+      "name": "Gurjeet Singh",
+      "state": "CA",
+      "title": "Member"
+    }
+  ]
+}

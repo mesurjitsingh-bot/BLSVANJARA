@@ -1,0 +1,43 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/gallery"
+public_folder: "/assets/gallery"
+
+collections:
+  - name: "gallery"
+    label: "Gallery"
+    files:
+      - file: "data/gallery.json"
+        label: "Gallery Photos"
+        name: "galleryPhotos"
+        fields:
+          - label: "Photos"
+            name: "photos"
+            widget: "list"
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: "Image", name: "src", widget: "image" }
+              - { label: "Caption (optional)", name: "caption", widget: "string", required: false }
+
+  - name: "members"
+    label: "Members"
+    files:
+      - file: "data/members.json"
+        label: "Members List"
+        name: "membersList"
+        fields:
+          - label: "Six Mukh Sevadar"
+            name: "fiveSinghs"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "State", name: "state", widget: "string", required: false }
+          - label: "Trustees"
+            name: "members"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Role (optional)", name: "role", widget: "string", required: false }
+              - { label: "State (optional)", name: "state", widget: "string", required: false }
